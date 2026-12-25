@@ -87,3 +87,4 @@ plt.axis('equal')
 
 # Display the final visualization
 plt.show()
+
